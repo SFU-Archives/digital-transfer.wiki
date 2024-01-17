@@ -2,11 +2,11 @@
 This site provides documentation for SFU Archives' digital transfer procedures. Procedures are from the point of view of Archives' staff who process the transfer. Procedures from the producers' point of view (SFU departmental staff or private donors) will be posted to the Archives' website.
 
 Procedures are organized by transfer phase:
-- [[A. Pre-transfer]]
-- [[B. Transfer]]
-- [[C. Validation]]
-- [[D. Ingest]]
-- [[E. Completion]]
+- [[1. Pre-transfer]]
+- [[2. Transfer]]
+- [[3. Validation]]
+- [[4. Ingest]]
+- [[5. Completion]]
 
 The **agents** involved in a digital transfer are:
 - `Producer` = An SFU departmental staff member or private donor who creates digital records that can be transferred to Archives.
