@@ -1,4 +1,4 @@
-This diagram sketches the main activities involved digital transfer and the agents involved in the proces.
+This diagram sketches out the main activities and agents involved in the digital transfer process.
 
 [[/images/workflow-digital-transfer.png|Digital transfer workflow diagram]]
 
