@@ -1,4 +1,4 @@
-## Digital Transfer
+### Digital Transfer
 This site provides documentation for SFU Archives' digital transfer procedures. Procedures are from the point of view of Archives' staff who process the transfer. Procedures from the producers' point of view (SFU departmental staff or private donors) will be posted to the Archives' website. See the [[Workflow Diagram]] for a visual representation of the overall process.
 
 Procedures are organized by transfer phase:
