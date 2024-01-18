@@ -1,5 +1,5 @@
 ### Digital Transfer
-This site provides documentation for SFU Archives' digital transfer procedures. Procedures are from the point of view of Archives' staff who process the transfer. Procedures from the producers' point of view (SFU departmental staff or private donors) will be posted to the Archives' website. See the [[Workflow Diagram]] for a visual representation of the overall process.
+These procedures for transfers of digital materials to SFU Archives are primarily from the point of view of Archives' staff who process the transfers. Procedures from the producers' point of view (SFU departmental staff or private donors) will be developed separately and published to the Archives' website. See the [[Workflow Diagram]] for a visual representation of the overall process. Note that documentation is a work in progress and in many places only an outline of steps has been provided, with detail yet to come.
 
 Procedures are organized by transfer phase:
 - [[1. Pre-transfer]]
@@ -8,7 +8,7 @@ Procedures are organized by transfer phase:
 - [[4. Ingest]]
 - [[5. Completion]]
 
-Three [[Checklists]] are available as pdf documents:
+Three [[checklists|Checklists and Training Material]] are available as pdf documents:
 - Digital Transfer Checklist (for producers).
 - Transfer Validation Checklist (for the archivist who determines whether to accept or reject a transfer).
 - Transfer Processing Checklist (for the archivist who receives and processes a digital transfer).
