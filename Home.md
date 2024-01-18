@@ -1,5 +1,5 @@
-### Digital Transfer
-This site provides documentation for SFU Archives' digital transfer procedures. Procedures are from the point of view of Archives' staff who process the transfer. Procedures from the producers' point of view (SFU departmental staff or private donors) will be posted to the Archives' website.
+## Digital Transfer
+This site provides documentation for SFU Archives' digital transfer procedures. Procedures are from the point of view of Archives' staff who process the transfer. Procedures from the producers' point of view (SFU departmental staff or private donors) will be posted to the Archives' website. See the [[Workflow Diagram]] for a visual representation of the overall process.
 
 Procedures are organized by transfer phase:
 - [[1. Pre-transfer]]
@@ -19,9 +19,6 @@ Processing activities may be shared between the following Archives' staff:
 - `SURA` = Systems and University Records Archivist.
 
 The Archives has not yet determined exactly which staff role will take on which transfer processing activities. Some activities require software that cannot be routinely installed on SFU Managed Macs (but have been installed on the computers of the `ArchTec` and `SURA`).
-
-## Workflow diagram
-[[/images/workflow-digital-transfer.png|Workflow diagram]]
 
 ```
 Last updated: Jan 17, 2024
