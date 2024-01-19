@@ -1,4 +1,4 @@
-Use this checklist when the Archives receives a digital transfer.
+Use this checklist when the Archives receives a digital transfer. 
 
 ### Create a Project folder on your local machine
 - The `Project folder` should include a sub-folder for `Reports`.
@@ -19,6 +19,10 @@ rsync --archive --verbose --checksum /path/to/source/ /path/to/destination/
 ```
 clamscan -ri --log=/path/to/log-file.txt /path/to/target/folder
 ```
+
+### Validate the Transfer folder as a bag
+- If the transfer was packaged as a `Bag` (e.g. using SFU MoveIt or DART), use DART to validate the package.
+- In DART select `Jobs` > `Validate a Bag`.
 
 ### Run Tree to capture directory structure
 ```
