@@ -1,5 +1,5 @@
 ### Digital Transfer
-These procedures for the transfer of digital materials to SFU Archives are primarily from the point of view of Archives' staff who manage the process. Procedures and other supporting documentation for producers (SFU departmental staff or private donors) will be developed separately and published to the Archives' website. See the [[Workflow Diagram]] for a visual representation of the overall process. Note that documentation is a work in progress and in many places only an outline of steps has been provided, with detail yet to come.
+These procedures for the transfer of digital materials to SFU Archives are primarily from the point of view of Archives' staff who manage the process. Procedures and other supporting documentation for producers (SFU departmental staff or private donors) will be developed separately and published to the Archives' website. See the [[Workflow Diagram]] for a visual representation of the overall process and the [[Summary Checklist]] for a quick overview of the steps. Note that documentation is a work in progress and in many places provides only a skeletal outline, with detail yet to come.
 
 Procedures are organized by transfer phase:
 - [[1. Pre-transfer]]
@@ -8,10 +8,9 @@ Procedures are organized by transfer phase:
 - [[4. Ingest]]
 - [[5. Completion]]
 
-Three [[checklists|Checklists and Training Material]] are available as pdf documents:
+A list of [[Support and Training Materials]] will list related resources; currently these include:
 - Digital Transfer Checklist (for producers).
-- Transfer Validation Checklist (for the archivist who determines whether to accept or reject a transfer).
-- Transfer Processing Checklist (for the archivist who receives and processes a digital transfer).
+- [Transfer Validation Checklist](https://github.com/SFU-Archives/digital-transfer/blob/master/downloads/digital-transfer-validation-checklist.pdf) (for the archivist who determines whether to accept or reject a transfer).
 
 The **agents** involved in a digital transfer are:
 - `Producer` = An SFU departmental staff member or private donor who creates digital records that can be transferred to Archives.
@@ -25,7 +24,7 @@ Processing activities may be shared between other Archives' staff:
 
 The Archives has not yet determined exactly which staff role will take on which transfer processing activities. Some activities require software that cannot be routinely installed on SFU `Managed computers` (but have been installed on the computers of the `ArchTec` and `SURA`).
 
-`Last updated: Jan 18, 2024`
+`Last updated: Jan 19, 2024`
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
