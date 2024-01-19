@@ -1,6 +1,6 @@
 This checklist gives a summary of all actions, with a link to the detailed guidelines.
 
-[1.1 Initiate or receive request to transfer](1. Pre-transfer.#1-initiate-or-receive-request-to-transfer]
+[1.1 Initiate or receive request to transfer](1. Pre-transfer#1-initiate-or-receive-request-to-transfer)
 - Can be initiated by producer or archivist
 
 [1.2 Accept or reject request](1. Pre-transfer#2-accept-or-reject-request)
