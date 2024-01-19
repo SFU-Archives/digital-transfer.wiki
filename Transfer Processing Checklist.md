@@ -1,12 +1,12 @@
 Use this checklist when the Archives receives a digital transfer.
 
 1. **Create a Project folder on your local machine**
-  - The `Project folder` should include a sub-folder for `Reports`.
+   - The `Project folder` should include a sub-folder for `Reports`.
 
 1. **Make a working copy of the Transfer package**
-  - SFU Vault transfer: Download the `Transfer package` from the `Deposit folder` on SFU Vault to the `Project folder`.
-  - Detachable drive transfer: use TeraCopy or [rsync] to copy the `Transfer folder` from the `Deposit drive` to the `Project folder`.
-  - rsync command:
+   - SFU Vault transfer: Download the `Transfer package` from the `Deposit folder` on SFU Vault to the `Project folder`.
+   - Detachable drive transfer: use TeraCopy or [rsync] to copy the `Transfer folder` from the `Deposit drive` to the `Project folder`.
+   - rsync command:
 
 1. Run ClamAV virus scan
 
