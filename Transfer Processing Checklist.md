@@ -1,45 +1,31 @@
-Use this checklist when the Archives receives a digital transfer. 
+This checklist gives a summary of all actions, with a link to the detailed guidelines.
 
-### Create a Project folder on your local machine
-- The `Project folder` should include a sub-folder for `Reports`.
-
-### Make a working copy of the Transfer package
-- Download a copy from the `Deposit folder` on SFU Vault transfer to your `Project folder`.
-- Transfers on detachable devices: copy `Transfer folder` from the `Deposit drive` to your `Project folder`.
-- If the `Transfer package` is too large for your desktop, attach the `Deposit drive` to your machine and run the analysis tools directly on the drive contents.
-- Use TeraCopy or [rsync](https://github.com/SFU-Archives/digital-repository-utilities/wiki/rsync) when copying from drives.
-
-```
-rsync --archive --verbose --checksum /path/to/source/ /path/to/destination/
-```
-
-### Run ClamAV virus scan
-- Update the virus database definitions (`freshclam`) before running the virus scan.
-
-```
-clamscan -ri --log=/path/to/log-file.txt /path/to/target/folder
-```
-
-### Validate the Transfer folder as a bag
-- If the transfer was packaged as a `Bag` (e.g. using SFU MoveIt or DART), use DART to validate the package.
-- In DART select `Jobs` > `Validate a Bag`.
-
-### Run Tree to capture directory structure
-```
-tree -d --charset=unicode > /path/to/tree.txt /path/to/transfer/folder
-```
-
-### Run Brunnhilde to analysis transfer contents
-```
-brunnhilde.py -nz /path/to/transfer/folder /path/to/output/folder
-```
-- The `output folder` you specify should NOT already exist: Brunnhilde will create it.
-- e.g. use `/ProjectFolder/brunnhilde` and let the app create the `brunnhile` folder for the output.
-
-### Upload Brunnhilde data to the AIS
-- Open the AIS **Digital Transfer Tool** module.
-- [AIS documentation here](https://github.com/SFU-Archives/ais-database/wiki) (forthcoming).
-
-### Output reports from AIS
+| Action | Command / note |
+|---|---|
+| 1.1 Initiate or receive request to transfer | Can be initiated by producer or archivist |
+| 1.2 Accept or reject request | See Transfer Validation Checklist |
+| 1.3 Determine transfer method | SFU Vault or detachable drive for large transfers (>3GB) |
+| 1.4 Create Accession record | AIS > Accession |
+| 1.5 Prepare deposit folder or drive |  |
+| 1.6 Send authorization notice |  |
+| 2.1 Create a project folder | Include a sub-folder for `reports` |
+| 2.2 Advise on creation of transfer package |  |
+| 2.3 Receive notice of deposit |  |
+| 2.4 Copy transfer package to project folder | ```rsync --archive --verbose --checksum /path/to/source/ /path/to/destination/``` |
+| 3.1 Scan for viruses: run ClamAV | `freshclam` (update virus definitions); `clamscan -ri --log=/path/to/log-file.txt /path/to/target/folder` |
+| 3.2 Validate Bag: DART | DART > Jobs > Validate a Bag |
+| 3.3 Document directory structure: run Tree | `tree -d --charset=unicode > /path/to/tree.txt /path/to/transfer/folder` |
+| 3.4 Analyze files: run Brunnhilde | `brunnhilde.py -nz /path/to/transfer/folder /path/to/output/folder` |
+| 3.5 Create analysis reports: AIS Digital Transfer Tool | AIS > Digital Transfer Tool |
+| 3.6 Accept or reject the transfer | See Transfer Validation Checklist |
+| 3.7 Upload Bag data to the AIS Accession record |  |
+| 4.1 Upload Transfer package to staging server |  |
+| 4.2 Determine whether restrictions apply |  |
+| 4.3 Ingest Transfer package to Archivematica | Use processing config |
+| 4.4 Register Backlog AIP in the AIS | Copy entry from Archivematica |
+| 5.1 Send Completion notice to producer | Generate from Accession record |
+| 5.2 Delete transitory copies of the Transfer package |  |
+| 5.3 Update the Accession record |  |
+| 5.4 File documentation on the Collection file |
 
 `Last updated: Jan 18, 2024`
