@@ -24,6 +24,8 @@ Processing activities may be shared between other Archives' staff:
 
 The Archives has not yet determined exactly which staff role will take on which transfer processing activities. Some activities require software that cannot be routinely installed on SFU `Managed computers` (but have been installed on the computers of the `ArchTec` and `SURA`).
 
+For recent changes and additions to the documentation, see the [README page](https://github.com/SFU-Archives/digital-transfer).
+
 `Last updated: Jan 19, 2024`
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
