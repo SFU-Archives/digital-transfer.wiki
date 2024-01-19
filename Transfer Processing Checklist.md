@@ -4,8 +4,10 @@ This checklist gives a summary of all actions, with a link to the detailed guide
 - Can be initiated by producer or archivist
 
 [[1.2 Accept or reject request|1. Pre-transfer#2-accept-or-reject-request]]
+- See Transfer Validation Checklist
 
 [[1.3 Determine transfer method|1. Pre-transfer#3-determine-transfer-method]]
+- SFU Vault or detachable `Deposit drive` if transfer is large (>GB)
 
 [[1.4 Create Accession record|1. Pre-transfer#4-create-accession-record]]
 
@@ -14,14 +16,23 @@ This checklist gives a summary of all actions, with a link to the detailed guide
 [[1.6 Send authorization notice|1. Pre-transfer#6-send-authorization-notice]]
 
 [[2.1 Create a project folder|2. Transfer#1-create-a-project-folder]]
+- Include sub-folder for `reports`
 
 [[2.2 Advise on creation of transfer package|2. Transfer#2-advise-on-creation-of-transfer-package]]
 
 [[2.3 Receive notice of deposit|2. Transfer#3-receive-notice-of-deposit]]
 
 [[2.4 Copy transfer package to project folder|2. Transfer#4-copy-transfer-package-to-project-folder]]
+```
+rsync --archive --verbose --checksum /path/to/source/ /path/to/destination/
+```
 
 [[3.1 Scan for viruses|3. Validation#1-scan-for-viruses]]
+- Update virus definitions before running scan (`freshclam`)
+
+```
+clamscan -ri --log=/path/to/log-file.txt /path/to/target/folder
+```
 
 [[3.2 Validate Bag|3. Validation#2-validate-bag]]
 
