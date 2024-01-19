@@ -1,13 +1,12 @@
 This checklist gives a summary of all actions, with a link to the detailed guidelines.
 
 [[1.1 Initiate or receive request to transfer|1. Pre-transfer#1-initiate-or-receive-request-to-transfer]]
-- Can be initiated by producer or archivist
 
 [[1.2 Accept or reject request|1. Pre-transfer#2-accept-or-reject-request]]
-- See Transfer Validation Checklist
+- See [Transfer Validation Checklist](https://github.com/SFU-Archives/digital-transfer/blob/master/downloads/digital-transfer-validation-checklist.pdf)
 
 [[1.3 Determine transfer method|1. Pre-transfer#3-determine-transfer-method]]
-- SFU Vault or detachable `Deposit drive` if transfer is large (>GB)
+- Use detachable `Deposit drive` if transfer is large (>3GB); otherwise SFU Vault.
 
 [[1.4 Create Accession record|1. Pre-transfer#4-create-accession-record]]
 
@@ -16,7 +15,6 @@ This checklist gives a summary of all actions, with a link to the detailed guide
 [[1.6 Send authorization notice|1. Pre-transfer#6-send-authorization-notice]]
 
 [[2.1 Create a project folder|2. Transfer#1-create-a-project-folder]]
-- Include sub-folder for `reports`
 
 [[2.2 Advise on creation of transfer package|2. Transfer#2-advise-on-creation-of-transfer-package]]
 
@@ -28,21 +26,33 @@ rsync --archive --verbose --checksum /path/to/source/ /path/to/destination/
 ```
 
 [[3.1 Scan for viruses|3. Validation#1-scan-for-viruses]]
-- Update virus definitions before running scan (`freshclam`)
+- Run ClamAV in Terminal window; update virus definitions before running scan (`freshclam`)
 
 ```
 clamscan -ri --log=/path/to/log-file.txt /path/to/target/folder
 ```
 
 [[3.2 Validate Bag|3. Validation#2-validate-bag]]
+- Use DART > `Jobs > Validate a Bag`
 
 [[3.3 Document directory structure|3. Validation#3-document-directory-structure]]
+- Run Tree in Terminal window
+
+```
+tree -d --charset=unicode > /path/to/tree.txt /path/to/transfer/folder
+```
 
 [[3.4 Analyze files|3. Validation#4-analyze-files]]
+- Run Brunnhilde in Terminal window.
+
+```
+brunnhilde.py -nz /path/to/transfer/folder /path/to/output/folder
+```
 
 [[3.5 Create analysis reports|3. Validation#5-create-analysis-reports]]
 
 [[3.6 Accept or reject the transfer|3. Validation#6-accept-or-reject-the-transfer]]
+- See [Transfer Validation Checklist](https://github.com/SFU-Archives/digital-transfer/blob/master/downloads/digital-transfer-validation-checklist.pdf)
 
 [[3.7 Upload Bag data to the AIS Accession record|3. Validation#7-upload-bag-data-to-the-ais-accession-record]]
 
