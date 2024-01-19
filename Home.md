@@ -8,9 +8,7 @@ Procedures are organized by transfer phase:
 - [[4. Ingest]]
 - [[5. Completion]]
 
-A list of [[Support and Training Materials]] will list related resources; currently these include:
-- Digital Transfer Checklist (for producers).
-- [Transfer Validation Checklist](https://github.com/SFU-Archives/digital-transfer/blob/master/downloads/digital-transfer-validation-checklist.pdf) (for the archivist who determines whether to accept or reject a transfer).
+A list of [[Support and Training Materials]] lists related resources currently available or planned.
 
 The **agents** involved in a digital transfer are:
 - `Producer` = An SFU departmental staff member or private donor who creates digital records that can be transferred to Archives.
